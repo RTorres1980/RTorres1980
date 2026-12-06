@@ -1,31 +1,50 @@
-# 👋 Robert Torres
+# Robert Torres
 
-**Financial services · Data analytics · AI · HR & payroll technology**
+**Payroll, HR & benefits technology · Financial data and automation**
 
-I bring 15+ years in wealth management, brokerage operations, retirement plans and regulatory compliance to data analytics, automation and AI. I build tools that apply that domain knowledge: reconciliations, risk models, data conversions and reporting pipelines.
+I help businesses run payroll, HR, benefits and retirement on one platform. Through Arc Intelligence, my
+Salt Lake City consultancy, I partner with PayLogics to move Utah employers onto the isolved People Cloud
+HRIS. Before that I spent 15+ years as a wealth advisor at E\*TRADE, Charles Schwab and Merrill Lynch,
+working with retirement plans, equity compensation, trust services and the platforms behind them.
 
-📍 Salt Lake City, UT · 🔗 [LinkedIn](https://www.linkedin.com/in/robert-torres-394535381) · 🤗 [Hugging Face](https://huggingface.co/Torres1980)
+The projects here put that domain knowledge into working code: payroll conversions, retirement plan
+compliance, reconciliations, data quality and reporting pipelines. Each one runs on synthetic data, has
+tests and CI, and explains its method in the README.
 
-**Also on:** [Kaggle](https://www.kaggle.com/roberttorres1980) · [Stack Overflow](https://stackoverflow.com/users/33333871/robert-torres) · [LFX (Linux Foundation)](https://app.lfx.dev/u/rtorres1980) · [Postman](https://www.postman.com/rtorres1980) · [Weights & Biases](https://forge.coreweave.com/profile/rtorres1980)
+[LinkedIn](https://www.linkedin.com/in/robert-torres-394535381) ·
+[Hugging Face](https://huggingface.co/Torres1980) ·
+[Kaggle](https://www.kaggle.com/roberttorres1980) ·
+[Stack Overflow](https://stackoverflow.com/users/33333871/robert-torres) ·
+[LFX](https://app.lfx.dev/u/rtorres1980) ·
+[Postman](https://www.postman.com/rtorres1980) ·
+[Weights & Biases](https://forge.coreweave.com/profile/rtorres1980) ·
+Salt Lake City, UT
 
 ---
 
-## 📂 Featured projects
+## Featured projects
 
-Each project runs on synthetic data, has tests, and has a README explaining the method and results.
+### Payroll, HR & retirement plans
+| Project | What it does |
+|---|---|
+| [**Payroll Conversion Audit**](https://github.com/RTorres1980/payroll-conversion-audit) · [live demo](https://huggingface.co/spaces/Torres1980/payroll-conversion-audit) | Pre-go-live audit for a business switching payroll providers: missing employees, pay rate and status differences, YTD balances that don't tie, Social Security wage-base and Medicare checks, deductions with the wrong tax treatment, invalid routing numbers and missing state tax accounts |
+| [**401(k) Plan Health Explorer**](https://huggingface.co/spaces/Torres1980/plan-health-explorer) | Turns the Department of Labor's Form 5500-SF filings into a health score and compliance flags for any small 401(k) plan: late deposits, bonding gaps, high fees |
+| [**DeferralGuard**](https://github.com/RTorres1980/deferral-guard) | Section 409A compliance screening for nonqualified deferred compensation plans: election timing, specified-employee delays and distribution checks, on Oracle Autonomous Database, APEX and OCI Generative AI |
+| [**Workday Financials Data Conversion**](https://github.com/RTorres1980/workday-financials-data-conversion-lead-demo) | Mock conversion from NetSuite and Concur to Workday: mappings, load files, validation, reconciliation and project documents |
 
 ### Private markets & equity compensation
 | Project | What it does |
 |---|---|
 | [**capstack**](https://github.com/RTorres1980/capstack) | Auditable private-capital operations: 409A valuations (OPM backsolve, DLOM), QSBS Section 1202 screening, pro-rata capital calls and portfolio KPI validation, with a tamper-evident ledger that replays any result |
-| [**DeferralGuard**](https://github.com/RTorres1980/deferral-guard) | Section 409A compliance screening for nonqualified deferred compensation plans: election timing, specified-employee delays and distribution checks, built on Oracle Autonomous Database, APEX and OCI Generative AI |
+| [**Alternatives Data Integrity**](https://huggingface.co/spaces/Torres1980/alts-data-integrity) | Reconciles alternative-investment and insurance activity between iCapital and Addepar, auto-fixing only reversible, rule-based breaks |
+| [**Alternatives Transaction Classifier**](https://huggingface.co/Torres1980/alts-transaction-classifier) | Text classifier that maps GP, administrator and carrier statement lines to 18 transaction types, with a confidence threshold that routes uncertain items to a person |
 
-### Trading & capital markets
+### Trading & capital markets operations
 | Project | What it does |
 |---|---|
-| [**secid-recon**](https://github.com/RTorres1980/secid-recon) | Validates and converts CUSIP, ISIN and SEDOL identifiers, maps them to Bloomberg FIGIs through OpenFIGI, and reconciles positions across custodian and administrator files, deployed as a hardened API on Kubernetes |
-| [**Trading Operations Suite**](https://github.com/RTorres1980/m1-trading-ops-suite) | Reconciles trades against broker confirmations, classifies every break, runs post-trade compliance checks, and produces SQL, an Excel report and a Streamlit dashboard |
-| [**Trading Ops Reconciliation Suite**](https://github.com/RTorres1980/trading-ops-reconciliation-suite) | Position and cash reconciliation against the custodian with suggested causes, plus best-execution analytics (price improvement, E/Q ratio, venue scorecard) |
+| [**secid-recon**](https://github.com/RTorres1980/secid-recon) | Validates and converts CUSIP, ISIN and SEDOL identifiers, maps them to FIGIs through OpenFIGI, and reconciles positions across custodian and administrator files, deployed as a hardened API on Kubernetes |
+| [**Trading Operations Suite**](https://github.com/RTorres1980/m1-trading-ops-suite) | Reconciles trades against broker confirmations, classifies every break, runs post-trade compliance checks, and produces an Excel report and a Streamlit dashboard |
+| [**Trading Ops Reconciliation Suite**](https://github.com/RTorres1980/trading-ops-reconciliation-suite) | Position and cash reconciliation against the custodian with suggested causes, plus best-execution analytics |
 | [**Securitized Products Analytics**](https://github.com/RTorres1980/SecuritizedProductsAnalytics) | Monthly cash-flow model for ABS, MBS and CMBS tranches with prepayment, default and spread stress tests |
 | [**Private Placement Screener**](https://github.com/RTorres1980/Private-Placement-Screener) | Screens private placement notes on NAIC designation, leverage, coverage and covenants, then ranks them on relative value |
 | [**Investor Services Toolkit**](https://github.com/RTorres1980/Capital-Markets) | Investor-level cash-flow reporting, data exception checks and a dashboard |
@@ -34,64 +53,52 @@ Each project runs on synthetic data, has tests, and has a README explaining the 
 | Project | What it does |
 |---|---|
 | [**Validata**](https://github.com/RTorres1980/Validata) | Streaming ETL (Kafka → Postgres) with record-level validation and table-level data quality checks that gate each run |
-| [**Workday Financials Data Conversion**](https://github.com/RTorres1980/workday-financials-data-conversion-lead-demo) | Mock conversion from NetSuite and Concur to Workday: mappings, load files, validation, reconciliation and project documents |
-| [**Financial Markets ETL**](https://github.com/RTorres1980/Financial-Market-ETL) | Config-driven market data pipeline to CSV and SQLite, with Docker and scheduled GitHub Actions runs |
 | [**Wealth ETL Project**](https://github.com/RTorres1980/wealth-etl-project) | Combines client, account, holding and transaction data, ties holdings to custodian balances, and flags data issues |
+| [**Financial Markets ETL**](https://github.com/RTorres1980/Financial-Market-ETL) | Config-driven market data pipeline to CSV and SQLite, with Docker and scheduled GitHub Actions runs |
 | [**Retail & Manufacturing Financial Intelligence**](https://github.com/RTorres1980/Local-Corporate) | P&L by location, subledger-to-GL reconciliation, inventory turnover and GMROI, and a revenue forecast |
 
-### Insurance, annuities & sales strategy
+### Insurance & sales strategy
 | Project | What it does |
 |---|---|
-| [**Life & Annuity Account Strategy**](https://github.com/RTorres1980/life-annuity-account-strategy) | Strategic account planning for carriers, IMOs and BGAs: account health scoring, MEDDPICC qualification, a weighted forecast, Mutual Action Plans and account plans |
 | [**Insurance Pricing Algorithm**](https://github.com/RTorres1980/insurance-pricing-algorithm) | Term life rating engine: mortality-based net premiums, risk-class factors, underwriting limits and modal premiums |
-| [**Crypto Intelligence Analysis**](https://github.com/RTorres1980/Crypto_Intelligence_Analysis) | Ranks large-cap cryptocurrencies on momentum, risk-adjusted return, trend and liquidity |
-| [**Friends, Foes & Office Productivity**](https://github.com/RTorres1980/workplace-productivity-analysis) | A lighthearted correlation study, and a lesson in why correlation isn't causation |
+| [**Life & Annuity Account Strategy**](https://github.com/RTorres1980/life-annuity-account-strategy) | Strategic account planning for carriers, IMOs and BGAs: account health scoring, a weighted forecast and account plans |
+| [**Partner Outreach Agent**](https://huggingface.co/spaces/Torres1980/partner-outreach-agent) | Salesforce Agentforce agent design for advisor referral partner outreach, with a compliance pre-check on every draft |
+
+Also: [Crypto Intelligence Analysis](https://github.com/RTorres1980/Crypto_Intelligence_Analysis) ·
+[Friends, Foes & Office Productivity](https://github.com/RTorres1980/workplace-productivity-analysis), a lighthearted lesson in why correlation isn't causation
 
 ---
 
-## 🤝 Open-source contributions
+## Open-source contributions
 
 | Project | Contribution |
 |---|---|
+| [FINOS FDC3](https://github.com/finos/FDC3) (Linux Foundation) | [#2368](https://github.com/finos/FDC3/pull/2368): Getting Started section for the documentation ([#1395](https://github.com/finos/FDC3/issues/1395)) |
 | [Addepar/RedFlag](https://github.com/Addepar/RedFlag) | [#19](https://github.com/Addepar/RedFlag/pull/19): fixed HTML comment stripping that was silently disabled, so PR template comments no longer reach the model, and a recursive `message` setter |
 | [Addepar/ember-table](https://github.com/Addepar/ember-table) | [#1263](https://github.com/Addepar/ember-table/pull/1263): fixed a crash when the loading indicator is torn down mid-update, with a regression test |
 | [Addepar/ember-table](https://github.com/Addepar/ember-table) | [#1264](https://github.com/Addepar/ember-table/pull/1264): fixed newly added columns rendering hidden under slack width constraints, with a regression test |
 
-## 🤗 Hugging Face Spaces
+---
 
-| Space | What it does |
-|---|---|
-| [**401(k) Plan Health Explorer**](https://huggingface.co/spaces/Torres1980/plan-health-explorer) | Compliance and fee flags for small 401(k) plans |
-| [**Alternatives Data Integrity**](https://huggingface.co/spaces/Torres1980/alts-data-integrity) | Reconciliation of alternative-investment and insurance data across reporting platforms |
-| [**Partner Outreach Agent**](https://huggingface.co/spaces/Torres1980/partner-outreach-agent) | Agent for advisor referral partner outreach |
+## Skills
 
-Plus a text-classification model for alternative-investment transactions: [alts-transaction-classifier](https://huggingface.co/Torres1980/alts-transaction-classifier).
+**Payroll, HR & benefits technology:** isolved People Cloud (administration, payroll, benefits, onboarding) · Workday · payroll conversions and YTD balancing · compensation and pay structures · benefit plan implementation · total rewards
+
+**Retirement plans & compliance:** 401(k) and defined benefit plans · nonqualified deferred compensation (409A) · ERISA, IRS and DOL compliance · equity compensation and stock plan services · trust services
+
+**Data & analytics:** Python · Excel · Power BI · Tableau · Streamlit · ETL and streaming pipelines (Kafka, PostgreSQL, SQLite) · data quality and validation · data conversion and migration · reconciliation and exception reporting
+
+**Cloud, AI & DevOps:** Oracle Cloud Infrastructure, Autonomous Database and APEX · Microsoft Azure · generative AI and machine learning · Docker · Kubernetes · GitHub Actions
+
+**CRM & revenue operations:** Salesforce (administration, sales operations) · HubSpot (reporting, data integrations, Service Hub) · Pipedrive · Mailchimp
+
+**Tax & accounting:** individual and business tax preparation (IRS VITA) · equity compensation and cryptocurrency tax · bookkeeping · QuickBooks
 
 ---
 
-## 🛠️ Skills
+## Certifications
 
-**Data analytics & BI:** Python · SQL · Excel · Power BI (data modeling, visualization) · Tableau · Streamlit dashboards · statistics and predictive modeling · reconciliation and exception reporting
-
-**Data engineering:** ETL and streaming pipelines (Kafka, PostgreSQL, SQLite) · data quality and validation · data conversion and migration · Docker · Kubernetes (Kustomize, kind) · GitHub Actions
-
-**AI & cloud:** generative AI and LLM engineering · machine learning · Oracle Cloud Infrastructure · Oracle Autonomous Database · Oracle APEX · Microsoft Azure
-
-**IT & security:** IT support · network security · cybersecurity fundamentals · UX design · project management
-
-**Payroll, HR & benefits technology:** isolved People Cloud (administration, payroll, benefits, onboarding) · Workday · compensation strategy and pay structures · benefit plan design and implementation · total rewards
-
-**Tax, accounting & finance:** individual tax preparation (IRS VITA) · equity compensation and cryptocurrency tax · bookkeeping · QuickBooks · structured-product cash-flow modeling · insurance pricing
-
-**CRM, sales & marketing:** MEDDPICC qualification · Mutual Action Plans · strategic account planning and forecasting · Salesforce (administration, sales operations, sales development) · HubSpot (reporting, data integrations, Service Hub, inbound sales and marketing) · Mailchimp email and SMS · SEO · revenue operations
-
-**Domain:** wealth management · brokerage and trading operations · retirement and nonqualified plan administration · ERISA, IRS and DOL compliance · medical billing and office administration
-
----
-
-## 🏆 Certifications
-
-60 certifications, kept in sync with my [LinkedIn profile](https://www.linkedin.com/in/robert-torres-394535381/details/certifications/). Expand a category for issuers, dates and verification links.
+64 certifications, kept in sync with my [LinkedIn profile](https://www.linkedin.com/in/robert-torres-394535381/details/certifications/). Expand a category for issuers, dates and verification links.
 
 <details>
 <summary><b>AI & cloud</b> (9)</summary>
@@ -162,13 +169,17 @@ Plus a text-classification model for alternative-investment transactions: [alts-
 </details>
 
 <details>
-<summary><b>Tax, accounting & finance</b> (7)</summary>
+<summary><b>Tax, accounting & finance</b> (11)</summary>
 
 | Certification | Issuer | Issued | Verify |
 |---|---|---|---|
+| Intuit Academy Tax Preparation Training | Intuit | Nov 2026 | — |
 | VITA/TCE Basic Certification | Internal Revenue Service | May 2026 | — |
 | Intuit Academy Cryptocurrency Tax Exam | Intuit | May 2026 | [Verify](https://www.credly.com/badges/d6d4bf9e-5441-4b0f-9f08-d1cb497ca96c) |
 | Intuit Academy Equity Compensation Tax Exam | Intuit | Mar 2026 | [Verify](https://www.credly.com/badges/095fd911-936f-462b-a127-310c880092d3) |
+| Intuit Academy Tax Exam – Level 2 | Intuit | — | — |
+| Intuit Academy Business Tax | Intuit | — | — |
+| Intuit Academy Tax Planning Strategies | Intuit | — | — |
 | Intuit Academy Tax Exam – Level 1 | Intuit | Mar 2026 · expires Mar 2027 | [Verify](https://www.credly.com/badges/f35e4f80-0e10-4a7c-95fb-753db243509f) |
 | Intuit Bookkeeping Certification | Intuit | Mar 2026 | [Verify](https://www.credly.com/badges/9fcd091a-4454-46d7-befb-a81cfbac74f7) |
 | QuickBooks Solution Selling – Product | Intuit | Mar 2026 | [Verify](https://www.credly.com/badges/03c754d8-b991-4677-8f33-b5de204cfb82) |
