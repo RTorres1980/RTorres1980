@@ -28,6 +28,7 @@ Salt Lake City, UT
 | Project | What it does |
 |---|---|
 | [**Payroll Conversion Audit**](https://github.com/RTorres1980/payroll-conversion-audit) · [live demo](https://huggingface.co/spaces/Torres1980/payroll-conversion-audit) | Pre-go-live audit for a business switching payroll providers: missing employees, pay rate and status differences, YTD balances that don't tie, Social Security wage-base and Medicare checks, deductions with the wrong tax treatment, invalid routing numbers and missing state tax accounts |
+| [**PayFlow Treasury API**](https://github.com/RTorres1980/payflow-treasury-api) · [Postman workspace](https://www.postman.com/rtorres1980) | Payroll funding API: checks ABA routing numbers, works out ACH send dates around bank holidays, tracks return rates against Nacha thresholds and forecasts cash. OpenAPI spec, Node backend, tests and a Postman collection whose tests recalculate each answer; planned in Jira, with updates posting to Slack |
 | [**401(k) Plan Health Explorer**](https://huggingface.co/spaces/Torres1980/plan-health-explorer) | Turns the Department of Labor's Form 5500-SF filings into a health score and compliance flags for any small 401(k) plan: late deposits, bonding gaps, high fees |
 | [**DeferralGuard**](https://github.com/RTorres1980/deferral-guard) | Section 409A compliance screening for nonqualified deferred compensation plans: election timing, specified-employee delays and distribution checks, on Oracle Autonomous Database, APEX and OCI Generative AI |
 | [**Workday Financials Data Conversion**](https://github.com/RTorres1980/workday-financials-data-conversion-lead-demo) | Mock conversion from NetSuite and Concur to Workday: mappings, load files, validation, reconciliation and project documents |
@@ -89,6 +90,8 @@ Also: [Crypto Intelligence Analysis](https://github.com/RTorres1980/Crypto_Intel
 **Data & analytics:** Python · Excel · Power BI · Tableau · Streamlit · ETL and streaming pipelines (Kafka, PostgreSQL, SQLite) · data quality and validation · data conversion and migration · reconciliation and exception reporting
 
 **Cloud, AI & DevOps:** Oracle Cloud Infrastructure, Autonomous Database and APEX · Microsoft Azure · generative AI and machine learning · Docker · Kubernetes · GitHub Actions
+
+**Delivery & collaboration:** Jira (planning, commits linked to tasks) · Slack (repo updates) · GitHub · Postman (API design, mock servers, automated tests)
 
 **CRM & revenue operations:** Salesforce (administration, sales operations) · HubSpot (reporting, data integrations, Service Hub) · Pipedrive · Mailchimp
 
