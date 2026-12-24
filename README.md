@@ -16,6 +16,7 @@ tests and CI, and explains its method in the README.
 [Kaggle](https://www.kaggle.com/roberttorres1980) ·
 [Stack Overflow](https://stackoverflow.com/users/33333871/robert-torres) ·
 [Postman](https://www.postman.com/rtorres1980) ·
+[Weights & Biases](https://forge.coreweave.com/profile/rtorres1980) ·
 Salt Lake City, UT
 
 ---
