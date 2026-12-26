@@ -2,7 +2,7 @@
 
 **Payroll, HR & benefits technology · Financial data and automation**
 
-I help businesses run payroll, HR, benefits and retirement on one platform. Through Arc Intelligence, my
+I help businesses run payroll, HR, benefits and retirement on one platform. Through [Arc Intelligence](https://arcintelligence.net/), my
 Salt Lake City consultancy, I partner with PayLogics to move Utah employers onto the isolved People Cloud
 HRIS. Before that I spent 15+ years as a wealth advisor at E\*TRADE, Charles Schwab and Merrill Lynch,
 working with retirement plans, equity compensation, trust services and the platforms behind them.
@@ -11,6 +11,7 @@ The projects here put that domain knowledge into working code: payroll conversio
 compliance, reconciliations, data quality and reporting pipelines. Each one runs on synthetic data, has
 tests and CI, and explains its method in the README.
 
+[Website](https://arcintelligence.net/) ·
 [LinkedIn](https://www.linkedin.com/in/robert-torres-394535381) ·
 [Hugging Face](https://huggingface.co/Torres1980) ·
 [Kaggle](https://www.kaggle.com/roberttorres1980) ·
