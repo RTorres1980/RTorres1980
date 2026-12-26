@@ -17,6 +17,7 @@ tests and CI, and explains its method in the README.
 [Stack Overflow](https://stackoverflow.com/users/33333871/robert-torres) ·
 [Postman](https://www.postman.com/rtorres1980) ·
 [Weights & Biases](https://forge.coreweave.com/profile/rtorres1980) ·
+[ORCID](https://orcid.org/0009-0003-8528-577X) ·
 Salt Lake City, UT
 
 ---
