@@ -27,7 +27,8 @@ Salt Lake City, UT
 
 **[The Seventh Business Day: Late Deposits, Missing Bonds and the Small American 401(k)](https://doi.org/10.5281/zenodo.25644405)** (2026), an
 independent report on 669,581 small 401(k) plans, from their own Department of Labor filings. Of the plans that
-reported late deposits in 2023, 39.9% did so again in 2024, against 2.6% of the rest.
+reported late deposits in 2023, 39.9% reported them again in 2024, against 2.6% of the rest. Some of those repeats are
+old failures still being corrected.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25644405.svg)](https://doi.org/10.5281/zenodo.25644405)
 
@@ -40,6 +41,7 @@ reported late deposits in 2023, 39.9% did so again in 2024, against 2.6% of the 
 | [**PayFlow Treasury API**](https://github.com/RTorres1980/payflow-treasury-api) · [live demo](https://huggingface.co/spaces/Torres1980/payflow-treasury) · [analysis on Kaggle](https://www.kaggle.com/code/roberttorres1980/how-much-cash-does-a-payroll-company-need) · [Postman workspace](https://www.postman.com/rtorres1980) | Payroll funding API: checks ABA routing numbers, works out ACH send dates around bank holidays, tracks return rates against Nacha thresholds and forecasts cash. OpenAPI spec, Node backend, tests and a Postman collection whose tests recalculate each answer; planned in Jira, with updates posting to Slack |
 | [**ACH File Checker**](https://github.com/RTorres1980/ach-file-checker) | Java library and command-line tool that builds payroll ACH files and checks them before they go to the bank: routing numbers, counts, hashes, totals, bank holidays and duplicate payments. Built with Apache Maven and published on GitHub Packages |
 | [**401(k) Plan Health Explorer**](https://huggingface.co/spaces/Torres1980/plan-health-explorer) · [report](https://doi.org/10.5281/zenodo.25644405) | Turns the Department of Labor's Form 5500-SF filings into a health score and compliance flags for any small 401(k) plan: late deposits, bonding gaps, high fees. It is the data behind my [published report](https://doi.org/10.5281/zenodo.25644405) |
+| [**Late Again**](https://github.com/RTorres1980/late-again) · [model](https://huggingface.co/Torres1980/late-again) | Predicts which small 401(k) plans will report a new late deposit next year. Tested once on 584,775 plans: 44% of its riskiest 1% were newly late, against 30% for the simple rule "late last year, so late again" |
 | [**DeferralGuard**](https://github.com/RTorres1980/deferral-guard) | Section 409A compliance screening for nonqualified deferred compensation plans: election timing, specified-employee delays and distribution checks, on Oracle Autonomous Database, APEX and OCI Generative AI |
 | [**Workday Financials Data Conversion**](https://github.com/RTorres1980/workday-financials-data-conversion-lead-demo) | Mock conversion from NetSuite and Concur to Workday: mappings, load files, validation, reconciliation and project documents |
 
